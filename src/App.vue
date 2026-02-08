@@ -226,7 +226,6 @@ const radiKruskala = async () => {
 const crtajGraf = () => {
   if (!grafRef.value) return;
 
-  // Priprema podataka za VIS-NETWORK
   const cvoroviVis = mojiCvorovi.value.map((c) => {
     let boja = "#D2E5FF";
 
@@ -241,7 +240,6 @@ const crtajGraf = () => {
     let boja = "#848484";
     let debljina = 1;
 
-    // Bojenje Dajkstre
     if (rezultatPut.value && rezultatPut.value.putanja) {
       const put = rezultatPut.value.putanja;
       for (let i = 0; i < put.length - 1; i++) {
@@ -255,7 +253,6 @@ const crtajGraf = () => {
       }
     }
 
-    // Bojenje Kruskala
     if (rezultatStablo.value && rezultatStablo.value.grane) {
       const grane = rezultatStablo.value.grane;
       const nadjena = grane.find(
@@ -303,24 +300,23 @@ onMounted(() => {
 </script>
 
 <style scoped>
-/* OVO CENTRIRA SVE NA EKRANU */
 .glavni-omot {
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background-color: #eef2f5; /* Siva pozadina celog sajta */
+  background-color: #eef2f5;
   padding: 20px;
   box-sizing: border-box;
 }
 
 .okvir {
-  width: 900px; /* Fiksna sirina da bude lepo */
+  width: 900px;
   font-family: sans-serif;
-  background: white; /* Bela kartica */
+  background: white;
   padding: 30px;
   border-radius: 15px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); /* Senka da iskoci */
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
 
 .graf-okvir {
